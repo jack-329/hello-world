@@ -1,2 +1,2 @@
 # hello-world
-repo for practising flow of Git 
+repo for practicing flow of Git 
